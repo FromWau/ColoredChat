@@ -1,0 +1,7 @@
+{
+  "name": "ColoredChat",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/FromWau/ColoredChat",
+  "description": "Type %red/%blue, FSU %H/%T/%E tokens, or #rrggbb hex in chat and it leaves your client as real ANSI, so every Northstar player sees the color while only you run it. Native ClientSayText detour, send-side, foreground only.",
+  "dependencies": []
+}
